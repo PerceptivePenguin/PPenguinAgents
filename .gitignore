@@ -162,3 +162,4 @@ cython_debug/
 .pytest_cache
 .venv
 /venv/
+AGENTS.md
