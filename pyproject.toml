@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "ppenguin"
 version = "1.0.0"
-description = "PPenguin 多智能体框架：工具协议、上下文工程、会话持久化、子代理机制、熔断器与 Skills 能力"
+description = "A flexible, extensible multi-agent framework for tool calling, context engineering, subagents, and Skills."
 readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]
